@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+requests
+lxml
+yfinance
+statsmodels
+scipy
+scikit-learn
+jupyter
